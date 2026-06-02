@@ -1,0 +1,215 @@
+html {
+  scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+    background-color: rgb(243, 129, 214);
+    text-align: center;
+    padding: 25px;
+   position: sticky;
+top: 0;
+z-index: 1000;
+}
+nav a {
+display: inline-block;
+text-decoration: none;
+color: rgba(240, 248, 255, 0.792);
+margin: 0 30px;
+padding: 5px 15px;
+border-radius: 25px;
+font-weight: bold;
+transition: all 0.3s ease;
+}
+nav a:hover{
+   background-color: rgb(210, 25, 173); 
+}
+.encabezado-img{
+    background-image: url(imagen-rosada);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: rgb(12, 12, 12);
+    text-align: center;
+}
+.encabezado-img{
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+.encabezado-img h1{
+    font-size: 60px;
+    padding: 15px 0;
+    margin: 0;
+}
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; 
+    }
+
+.item img {
+    width: 250px;       
+    height: 250px;
+    object-fit: cover;  
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.item img:hover {
+    transform: scale(1.05);
+}
+.seccion-bg1{
+    padding: 80px 10% !important; 
+    text-align: center;
+    background-color: white; 
+   } 
+.contenedor-metas {
+    display: flex;
+    justify-content: center;
+    gap: 40px; 
+    margin-top: 40px;
+    flex-wrap: wrap; 
+}
+
+.tarjeta-meta {
+    background-color: #fce4ec; 
+    padding: 30px !important;  
+    border-radius: 20px;       
+    border: 2px solid #ad1457; 
+    width: 350px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.tarjeta-meta strong {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #ad1457;
+}
+
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 30px;      
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
+.galeria .item img {
+    width: 280px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #ad1457; 
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: 60px;
+}
+.seccion-contacto {
+    background-color: #f7f7f7; 
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor-contacto {
+    width: 100%;
+    max-width: 500px;
+    background-color: #f0f0f0; 
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+/* Barra del título superior */
+.titulo-contacto {
+    background-color: #fbc4d0; 
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+.caja-formulario {
+    background-color: #ffffff; 
+    margin: 25px;
+    padding: 25px;
+    border-radius: 6px;
+}
+.grupo-campo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+.grupo-campo label {
+    display: block;
+    color: #7a7a7a; 
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+.grupo-campo input, 
+.grupo-campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e2e2e2; 
+    background-color: #fafafa; 
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+    color: #333333;
+    transition: all 0.3s ease;
+}
+.grupo-campo input:focus, 
+.grupo-campo textarea:focus {
+    outline: none;
+    border-color: #fbc4d0;
+    background-color: #ffffff;
+}
+
+.grupo-campo textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.boton-enviar {
+    background-color: #fbc4d0; 
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+/* Efecto al pasar el cursor por encima del botón */
+.boton-enviar:hover {
+    background-color: #f9abbc; /* Un rosado un poquitico más intenso al pasar el mouse */
+}
+
+.boton-enviar:active {
+    transform: scale(0.98); /* Efecto de hundido al darle clic */
+}
